@@ -1,6 +1,6 @@
 # Download
 
-[Windows](https://raw.githubusercontent.com/micahlagrange/discord-game-activity/discord-game-activity.exe)
+[Windows](https://raw.githubusercontent.com/micahlagrange/discord-game-activity/master/discord-game-activity.exe)
 
 # Linux/Other:
 
